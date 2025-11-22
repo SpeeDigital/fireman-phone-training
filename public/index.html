@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>אימון מוקדני כבאות והצלה 🚒</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚒 אימון מוקדני כבאות והצלה</h1>
+            <p class="subtitle">לחץ על המיקרופון והתחל לדבר עם האזרח</p>
+        </header>
+
+        <div class="status-bar">
+            <div class="status-indicator" id="status">
+                <span class="status-dot"></span>
+                <span id="statusText">מוכן להתחלה</span>
+            </div>
+        </div>
+
+        <div class="main-area">
+            <!-- Microphone Button -->
+            <div class="mic-container">
+                <button id="micButton" class="mic-button" aria-label="לחץ לדיבור">
+                    <svg class="mic-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                        <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                        <line x1="12" y1="19" x2="12" y2="23"></line>
+                        <line x1="8" y1="23" x2="16" y2="23"></line>
+                    </svg>
+                </button>
+                <p class="mic-hint" id="micHint">לחץ והחזק לדיבור</p>
+            </div>
+
+            <!-- Transcript Area -->
+            <div class="transcript-area" id="transcriptArea">
+                <div class="transcript-header">תמליל השיחה</div>
+                <div class="transcript-content" id="transcriptContent">
+                    <p class="placeholder">השיחה תופיע כאן...</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Control Buttons -->
+        <div class="controls">
+            <button id="newScenarioBtn" class="control-btn secondary">
+                🔄 תרחיש חדש
+            </button>
+            <button id="evaluateBtn" class="control-btn primary">
+                📊 הצג תוצאות
+            </button>
+        </div>
+
+        <!-- Evaluation Modal -->
+        <div id="evaluationModal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2>הערכת ביצועים</h2>
+                    <button class="close-btn" id="closeModal">&times;</button>
+                </div>
+                <div class="modal-body" id="evaluationContent">
+                    <div class="loading">טוען הערכה...</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

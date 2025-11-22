@@ -1,0 +1,19 @@
+{
+  "name": "fireman-phone-training",
+  "version": "1.0.0",
+  "description": "Emergency dispatcher training bot with voice interaction",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["emergency", "training", "voice", "dispatcher"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "@anthropic-ai/sdk": "^0.24.0"
+  }
+}
